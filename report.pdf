@@ -1,0 +1,60 @@
+AI 100 Midterm Project: Deep Learning Practice
+Hospitality and RPTM Review Sentiment Classification
+Student Name: Sawsan Alnassir
+Course: AI 100
+Date: March 2026
+
+1.	Problem Definition
+
+The goal of this project is to use a deep learning model to classify short customer reviews in hospitality and RPTM contexts as either positive or negative. This is a binary classification problem because the model chooses between two labels: Positive Review and Negative Review.
+This topic is connected to Hospitality and RPTM because hotels, resorts, events, tours, recreation programs, and tourism businesses depend heavily on guest feedback. If businesses can automatically classify reviews, they can better understand guest satisfaction, service quality, and areas that need improvement.
+2.	Dataset Curation
+
+For this project, I created a small sample dataset of hospitality and RPTM-related reviews. The dataset includes short sentences about hotels, rooms, staff, service, tours, recreation programs, events, food, and guest experiences.
+The labels were assigned manually. A positive review was labeled as 1, and a negative review was labeled as 0. The training dataset included 20 examples, and the testing dataset included 8 examples. This dataset is small, but it is enough to demonstrate the deep learning process for this class project.
+Sample Dataset Examples
+Review Example	Label	Meaning
+The hotel staff were friendly and helpful	1	Positive
+The room was clean comfortable and quiet	1	Positive
+The recreation program was fun and safe	1	Positive
+The room was dirty and noisy	0	Negative
+The staff were rude and unhelpful	0	Negative
+The event was crowded confusing and poorly planned	0	Negative
+3. Deep Learning Model
+The code uses a neural network built with PyTorch. Since the input data is text, the reviews are first cleaned and tokenized. Then the words are converted into numerical vectors using a simple bag-of-words method. This allows the model to process text as numbers.
+The neural network includes dense layers, ReLU activation functions, and a sigmoid output layer. The sigmoid output gives a score between 0 and 1. Scores closer to 1 are classified as positive, and scores closer to 0 are classified as negative.
+Model Structure
+•	Text preprocessing and tokenization
+•	Bag-of-words vectorization
+•	Linear neural network layer with 16 hidden units
+•	ReLU activation
+•	Second linear layer with 8 hidden units
+•	Sigmoid output layer for binary classification
+The model was trained for 100 epochs using binary cross entropy loss and the Adam optimizer. This setup is simple, but it shows the main steps of building a deep learning model for text classification.
+4. Results and Presentation
+After training, the model was tested on 8 new review examples. In this demonstration, the model correctly classified the test examples and reached a test accuracy of 1.00. Because the dataset is small and simple, this result should not be interpreted as a real-world production-level accuracy. Instead, it shows that the model learned patterns from the sample dataset.
+Test Results Summary
+Review	True Label	Prediction Score	Predicted Label
+The hotel staff were helpful and kind	Positive	0.9998	Positive
+The room was clean and comfortable	Positive	0.9912	Positive
+The tour was enjoyable and organized	Positive	0.9994	Positive
+The room was dirty and bad	Negative	0.0000	Negative
+The staff were rude and slow	Negative	0.0002	Negative
+The event was confusing and poorly planned	Negative	0.0000	Negative
+The code also tested new hospitality and RPTM examples not used in the training or testing tables. For example, the model classified “The hotel staff were kind and the room was clean” as positive and “The event was poorly planned and confusing” as negative.
+Training Loss Figure
+ 
+Figure 1. Training loss decreased over the epochs, which means the model was learning from the training examples.
+5. Lessons and Experience
+This project helped me understand how deep learning can be used outside of image recognition. Text reviews can also be used for classification when they are converted into numbers. I learned that preprocessing is an important step because the model cannot directly understand words unless the words are represented numerically.
+I also learned that a small dataset can help demonstrate the idea, but it is not enough for a real hospitality business. A real hotel, resort, or tourism company would need many more reviews from real customers to make the model more reliable. The model might also need more advanced language processing methods to understand sarcasm, mixed opinions, or detailed guest feedback.
+Overall, this project showed me that deep learning can support hospitality and RPTM by helping businesses analyze customer satisfaction, service problems, and guest experience trends more efficiently.
+6. GitHub Files Included
+•	main.py - Python code for training and testing the deep learning model
+•	README.md - Project description and instructions for running the code
+•	requirements.txt - Required Python libraries
+•	results_output.txt - Example output generated after running the code
+•	training_loss.png - Figure generated by the code
+•	report.pdf - This project report
+7. Conclusion
+The midterm project successfully defines a classification problem related to Hospitality and RPTM, creates a small dataset, builds a deep learning model, and shows results. The project is not designed to be state of the art, but it demonstrates the complete workflow of using a neural network to solve a classification problem.
