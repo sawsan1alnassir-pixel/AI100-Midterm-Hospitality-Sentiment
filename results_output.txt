@@ -1,0 +1,68 @@
+AI 100 Midterm Project Results
+Project: Hospitality/RPTM Review Sentiment Classification
+Training examples: 20
+Testing examples: 8
+Vocabulary size: 68
+Test accuracy: 1.00
+
+Test review predictions:
+Review: The hotel staff were helpful and kind
+True label: Positive
+Prediction score: 0.9998
+Predicted label: Positive
+------------------------------------------------------------
+Review: The room was clean and comfortable
+True label: Positive
+Prediction score: 0.9912
+Predicted label: Positive
+------------------------------------------------------------
+Review: The tour was enjoyable and organized
+True label: Positive
+Prediction score: 0.9994
+Predicted label: Positive
+------------------------------------------------------------
+Review: The service was excellent and fast
+True label: Positive
+Prediction score: 0.9991
+Predicted label: Positive
+------------------------------------------------------------
+Review: The room was dirty and bad
+True label: Negative
+Prediction score: 0.0000
+Predicted label: Negative
+------------------------------------------------------------
+Review: The staff were rude and slow
+True label: Negative
+Prediction score: 0.0002
+Predicted label: Negative
+------------------------------------------------------------
+Review: The food was cold and disappointing
+True label: Negative
+Prediction score: 0.0000
+Predicted label: Negative
+------------------------------------------------------------
+Review: The event was confusing and poorly planned
+True label: Negative
+Prediction score: 0.0000
+Predicted label: Negative
+------------------------------------------------------------
+
+New hospitality/RPTM examples:
+Review: The hotel staff were kind and the room was clean
+Prediction score: 0.9916
+Predicted sentiment: Positive
+------------------------------------------------------------
+Review: The event was poorly planned and confusing
+Prediction score: 0.0000
+Predicted sentiment: Negative
+------------------------------------------------------------
+Review: The park program was enjoyable and safe
+Prediction score: 1.0000
+Predicted sentiment: Positive
+------------------------------------------------------------
+Review: The food was terrible and the service was slow
+Prediction score: 0.0000
+Predicted sentiment: Negative
+------------------------------------------------------------
+
+Saved figure: training_loss.png
